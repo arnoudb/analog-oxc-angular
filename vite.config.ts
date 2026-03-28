@@ -14,8 +14,10 @@ export default defineConfig(({ mode }) => ({
     mainFields: ['module'],
   },
   plugins: [
+    angular({
+      angularVersion: {major: 21, minor: 2, patch: 6}
+    })
     // analogAngular(),
-    angular()
     // inspect({
     //   build: true
     // })
