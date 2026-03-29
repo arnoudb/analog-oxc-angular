@@ -1,0 +1,7 @@
+@use 'sass:color';
+
+.test-div2:after {
+  content: '\2022'; /* the way it should be */
+  color: color.invert(yellow); /* make sure sass compilation works */
+}
+
