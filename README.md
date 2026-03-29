@@ -1,6 +1,6 @@
 # Analog Angular Application Builder + oxc Angular Vite Plugin
 
-This is a test project with 50 pages and 10K total components.
+This is a test project for @ocx-angular/vite
 
 ## Setup
 
@@ -12,14 +12,14 @@ Run `npm start` for a dev server. Navigate to `http://localhost:5173/`. The appl
 
 ## Build
 
-To run a build with the Angular CLI application builder: 
-
-```sh
-npm run build-ng
-```
-
 To run a build with the Vite CLI + oxc Angular Vite Plugin: 
 
 ```sh
 npm run build
+```
+
+You can also still build with the Angular CLI application builder:
+
+```sh
+npm run build-ng
 ```
