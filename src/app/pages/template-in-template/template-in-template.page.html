@@ -1,0 +1,13 @@
+Angular now supports string templates template in component templates like:
+<code><pre>[echo]="`${{ '{' }}input1(){{ '}' }} + ${{ '{' }}input2(){{ '}' }}`"</pre></code>
+
+This works great:
+<echo [echo]="`${input1()} + ${input2()}`" />
+
+
+But if we use an async pipe with a subject the interpolation fails:
+<echo [echo]="`${( subject$ | async )} + ${input2()}`" />
+
+Extracting it first into a template variable does work:
+@let extracted = ( subject$ | async );
+<echo [echo]="`${extracted} + ${input2()}`" />
